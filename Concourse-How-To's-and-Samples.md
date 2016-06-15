@@ -1,4 +1,4 @@
-# Concourse How-To's and Samples
+This repository provides sample code and recipes on Concourse CI pipelines and deployments.
 
 - [Blue-Green application deployment pipeline](https://github.com/lsilvapvt/concourse-pipeline-samples/tree/master/blue-green-app-deployment)  
 [![Blue-Green application deployment pipeline](https://raw.githubusercontent.com/lsilvapvt/concourse-pipeline-samples/master/common/images/bg-pipeline-icon.jpg)](https://github.com/lsilvapvt/concourse-pipeline-samples/tree/master/blue-green-app-deployment)
